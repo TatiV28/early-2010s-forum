@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Славянский Ведьмин Круг - Форум Эзотерики</title>
+    <style>
+        body {
+            background: url('https://i.imgur.com/3zX9v7V.jpg') repeat; /* Dark mystical forest background */
+            font-family: Verdana, Arial, sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        #container {
+            width: 900px;
+            margin: 20px auto;
+            background: #f5f5e6 url('https://i.imgur.com/kjL2N9z.png') repeat-x; /* Parchment-like texture */
+            border: 2px solid #5a2d0c;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+        #header {
+            background: url('https://i.imgur.com/9bW3mQz.png') no-repeat center;
+            height: 150px;
+            text-align: center;
+            color: #fff;
+            text-shadow: 2px 2px 2px #000;
+        }
+        #header h1 {
+            margin: 0;
+            padding-top: 50px;
+            font-size: 28px;
+            font-family: 'Times New Roman', serif;
+        }
+        #nav {
+            background: #5a2d0c;
+            padding: 10px;
+            text-align: center;
+        }
+        #nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        #nav a:hover {
+            color: #ffd700;
+        }
+        .forum-section {
+            margin: 20px;
+            border: 1px solid #5a2d0c;
+            background: #fff;
+        }
+        .forum-section h2 {
+            background: #5a2d0c;
+            color: #fff;
+            padding: 10px;
+            margin: 0;
+            font-size: 18px;
+        }
+        .thread {
+            padding: 10px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .thread a {
+            color: #5a2d0c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .thread a:hover {
+            color: #ffd700;
+        }
+        .thread .meta {
+            color: #666;
+            font-size: 12px;
+        }
+        .post {
+            margin: 10px;
+            padding: 10px;
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+        }
+        .post .author {
+            font-weight: bold;
+            color: #5a2d0c;
+        }
+        .post .date {
+            color: #666;
+            font-size: 12px;
+        }
+        .post-form {
+            margin: 20px;
+        }
+        .post-form textarea {
+            width: 100%;
+            height: 100px;
+            border: 1px solid #5a2d0c;
+            padding: 5px;
+        }
+        .post-form input[type="submit"] {
+            background: #5a2d0c;
+            color: #fff;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        .post-form input[type="submit"]:hover {
+            background: #ffd700;
+            color: #000;
+        }
+        #footer {
+            background: #5a2d0c;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+        }
+        .rune {
+            float: right;
+            margin: 10px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="header">
+            <h1>Славянский Ведьмин Круг</h1>
+        </div>
+        <div id="nav">
+            <a href="#">Главная</a>
+            <a href="#">Обряды</a>
+            <a href="#">Боги</a>
+            <a href="#">Руны</a>
+            <a href="#">Легенды</a>
+            <a href="#">Профиль</a>
+        </div>
+        <div class="forum-section">
+            <h2>Храм Перуна - Обсуждение Силы и Магии</h2>
+            <img src="https://i.imgur.com/7kQvL3z.png" alt="Perun Rune" class="rune" width="50">
+            <div class="thread">
+                <a href="#">Как призвать Перуна для защиты?</a>
+                <div class="meta">Автор: Громовик | Дата: 01.08.2010 | Ответов: 23</div>
+            </div>
+            <div class="thread">
+                <a href="#">Обряд на силу молнии</a>
+                <div class="meta">Автор: Жрица_Огня | Дата: 31.07.2010 | Ответов: 15</div>
+            </div>
+        </div>
+        <div class="forum-section">
+            <h2>Лес Велеса - Тайны Природы и Загробного Мира</h2>
+            <img src="https://i.imgur.com/9vT2mQz.png" alt="Veles Rune" class="rune" width="50">
+            <div class="thread">
+                <a href="#">Встречи с Навью: как общаться с духами?</a>
+                <div class="meta">Автор: Ведун_Леса | Дата: 30.07.2010 | Ответов: 42</div>
+            </div>
+            <div class="thread">
+                <a href="#">Травы Велеса для исцеления</a>
+                <div class="meta">Автор: Знахарка | Дата: 29.07.2010 | Ответов: 19</div>
+            </div>
+        </div>
+        <div class="forum-section">
+            <h2>Круг Лады - Любовь и Гармония</h2>
+            <img src="https://i.imgur.com/3mP9kQz.png" alt="Lada Rune" class="rune" width="50">
+            <div class="thread">
+                <a href="#">Обереги Лады для семейного счастья</a>
+                <div class="meta">Автор: Светозара | Дата: 01.08.2010 | Ответов: 30</div>
+            </div>
+            <div class="thread">
+                <a href="#">Ритуалы на привлечение любви</a>
+                <div class="meta">Автор: Звезда_Утра | Дата: 31.07.2010 | Ответов: 25</div>
+            </div>
+        </div>
+        <div class="post-form">
+            <h2>Создать новую тему</h2>
+            <form>
+                <input type="text" placeholder="Название темы" style="width: 100%; padding: 5px; margin-bottom: 10px;">
+                <textarea placeholder="Ваше сообщение..."></textarea>
+                <input type="submit" value="Отправить">
+            </form>
+        </div>
+        <div id="footer">
+            &copy; 2010 Славянский Ведьмин Круг | Все права защищены | Связь с волхвами: vedmakrug@yandex.ru
+        </div>
+    </div>
+    <script>
+        // Basic form submission alert (no backend)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Ваше сообщение отправлено в эфир славянских богов!');
+        });
+    </script>
+</body>
+</html>
